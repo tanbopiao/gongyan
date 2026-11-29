@@ -1,0 +1,37 @@
+# 共砚（gongyan）— upterm 收编版
+
+> 共砚 — 收编存档与社区延续版 of railsware/upterm (A terminal emulator for the 21st century.)
+
+## About
+
+- Upstream project: https://github.com/railsware/upterm
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- README/
+- build/
+- docs/
+- images/
+- src/
+- test/
+- typings/
+
+## Key files
+- .dockerignore
+- .gitignore
+- .node-version
+- .npmrc
+- .nvmrc
+- .travis.yml
+- ACKNOWLEDGMENTS.md
+- CONTRIBUTING.md
+- Dockerfile
+- LICENSE
